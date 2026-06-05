@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Sky -->
+    <path
+        android:fillColor="#B2EBF2"
+        android:pathData="M0,0h400v250h-400z" />
+    <!-- Ground -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M0,250h400v150h-400z" />
+    <!-- Tree trunk -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M190,180h20v120h-20z" />
+    <!-- Tree foliage -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M200,80m-60,0a60,80 0,1 1,120 0a60,80 0,1 1,-120 0" />
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,60m-20,0a20,15 0,1 1,40 0a20,15 0,1 1,-40 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,55m-25,0a25,18 0,1 1,50 0a25,18 0,1 1,-50 0" />
+</vector>

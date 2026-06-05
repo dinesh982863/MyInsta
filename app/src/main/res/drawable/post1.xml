@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Sky -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M0,0h400v250h-400z" />
+    <!-- Mountain -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,400L200,100L400,400Z" />
+    <!-- Snow cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,180L200,100L240,180Z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M320,80m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+</vector>
