@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Sky gradient -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M0,0h400v200h-400z" />
+    <!-- Water -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M0,200h400v200h-400z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M200,180m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Reflection -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:alpha="0.3"
+        android:pathData="M185,220h30v180h-30z" />
+</vector>
